@@ -1,110 +1,110 @@
 {
-  "updatedAt": "2026-12-07T04:37:58.623Z",
+  "updatedAt": "2026-12-08T04:27:59.020Z",
   "source": "Xotelo (TripAdvisor)",
   "stations": {
     "seoul": {
       "ok": true,
-      "updatedAt": "2026-12-07T04:41:05.347Z",
+      "updatedAt": "2026-12-08T04:36:08.611Z",
       "count": 300,
       "locationKey": "g294197",
       "prices": {
-        "rate": 29,
-        "ref": 203,
+        "rate": 30,
+        "ref": 202,
         "similar": 68,
         "none": 0
       },
       "seasonFactor": {
-        "value": 1.373963334788302,
-        "pairs": 28,
+        "value": 1.3850574712643677,
+        "pairs": 29,
         "source": "Station"
       },
       "rates": {
-        "plan": 0,
+        "plan": 29,
         "ref": 0,
-        "occ": 0,
+        "occ": 20,
         "failed": 0,
-        "requested": 1,
-        "planned": 1
+        "requested": 82,
+        "planned": 82
       }
     },
     "jeju": {
       "ok": true,
-      "updatedAt": "2026-12-07T04:41:05.354Z",
+      "updatedAt": "2026-12-08T04:36:08.620Z",
       "count": 300,
       "locationKey": "g297892",
       "prices": {
-        "rate": 16,
-        "ref": 139,
-        "similar": 145,
+        "rate": 18,
+        "ref": 143,
+        "similar": 139,
         "none": 0
       },
       "seasonFactor": {
-        "value": 1.2533333333333334,
-        "pairs": 15,
+        "value": 1.24,
+        "pairs": 17,
         "source": "Station"
       },
       "rates": {
-        "plan": 0,
-        "ref": 8,
-        "occ": 2,
+        "plan": 18,
+        "ref": 14,
+        "occ": 18,
         "failed": 0,
-        "requested": 29,
-        "planned": 29
+        "requested": 101,
+        "planned": 101
       }
     },
     "busan": {
       "ok": true,
-      "updatedAt": "2026-12-07T04:41:05.360Z",
+      "updatedAt": "2026-12-08T04:36:08.634Z",
       "count": 300,
       "locationKey": "g297884",
       "prices": {
-        "rate": 21,
-        "ref": 170,
-        "similar": 109,
+        "rate": 22,
+        "ref": 164,
+        "similar": 114,
         "none": 0
       },
       "seasonFactor": {
-        "value": 1.2728782954135067,
-        "pairs": 20,
+        "value": 1.2387387387387387,
+        "pairs": 21,
         "source": "Station"
       },
       "rates": {
-        "plan": 1,
-        "ref": 19,
-        "occ": 0,
+        "plan": 22,
+        "ref": 13,
+        "occ": 20,
         "failed": 0,
-        "requested": 47,
-        "planned": 47
+        "requested": 119,
+        "planned": 119
       }
     },
     "gyeongju": {
       "ok": true,
-      "updatedAt": "2026-12-07T04:41:05.365Z",
+      "updatedAt": "2026-12-08T04:36:08.644Z",
       "count": 300,
       "locationKey": "g297888",
       "prices": {
-        "rate": 12,
-        "ref": 100,
-        "similar": 188,
+        "rate": 13,
+        "ref": 102,
+        "similar": 185,
         "none": 0
       },
       "seasonFactor": {
-        "value": 1.1428571428571428,
+        "value": 1.09375,
         "pairs": 11,
         "source": "Station"
       },
       "rates": {
-        "plan": 1,
-        "ref": 16,
-        "occ": 3,
+        "plan": 11,
+        "ref": 20,
+        "occ": 16,
         "failed": 0,
-        "requested": 65,
-        "planned": 65
+        "requested": 126,
+        "planned": 126
       }
     },
     "gangnam": {
       "ok": true,
-      "updatedAt": "2026-12-07T04:41:05.370Z",
+      "updatedAt": "2026-12-08T04:36:08.649Z",
       "count": 300,
       "locationKey": "g294197",
       "prices": {
@@ -114,22 +114,22 @@
         "none": 0
       },
       "seasonFactor": {
-        "value": 1.5636363636363637,
+        "value": 1.612565445026178,
         "pairs": 31,
         "source": "Station"
       },
       "rates": {
-        "plan": 0,
+        "plan": 31,
         "ref": 0,
-        "occ": 0,
+        "occ": 20,
         "failed": 0,
-        "requested": 1,
-        "planned": 1
+        "requested": 80,
+        "planned": 80
       }
     }
   },
   "occFactor": {
     "1": 1,
-    "3": 1.23
+    "3": 1.24
   }
 }
