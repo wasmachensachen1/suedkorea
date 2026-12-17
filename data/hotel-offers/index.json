@@ -1,116 +1,116 @@
 {
-  "updatedAt": "2026-12-16T03:58:46.549Z",
+  "updatedAt": "2026-12-17T03:57:53.559Z",
   "source": "Xotelo (TripAdvisor)",
   "stations": {
     "seoul": {
       "ok": true,
-      "updatedAt": "2026-12-16T04:06:47.119Z",
+      "updatedAt": "2026-12-17T04:07:58.939Z",
       "count": 300,
       "locationKey": "g294197",
       "prices": {
         "rate": 32,
-        "ref": 200,
-        "similar": 68,
+        "ref": 202,
+        "similar": 66,
         "none": 0
       },
       "seasonFactor": {
-        "value": 1.4104477611940298,
+        "value": 1.4427480916030535,
         "pairs": 31,
         "source": "Station"
       },
       "rates": {
-        "plan": 31,
-        "ref": 0,
-        "occ": 20,
+        "plan": 0,
+        "ref": 128,
+        "occ": 0,
         "failed": 0,
-        "requested": 82,
-        "planned": 82
+        "requested": 151,
+        "planned": 151
       }
     },
     "jeju": {
       "ok": true,
-      "updatedAt": "2026-12-16T04:06:47.126Z",
+      "updatedAt": "2026-12-17T04:07:58.947Z",
       "count": 300,
       "locationKey": "g297892",
       "prices": {
-        "rate": 18,
-        "ref": 138,
-        "similar": 144,
+        "rate": 17,
+        "ref": 133,
+        "similar": 150,
         "none": 0
       },
       "seasonFactor": {
-        "value": 1.1590909090909092,
-        "pairs": 17,
+        "value": 1.3029696363029697,
+        "pairs": 14,
         "source": "Station"
       },
       "rates": {
-        "plan": 18,
-        "ref": 9,
-        "occ": 18,
+        "plan": 0,
+        "ref": 87,
+        "occ": 2,
         "failed": 0,
-        "requested": 99,
-        "planned": 99
+        "requested": 154,
+        "planned": 154
       }
     },
     "busan": {
       "ok": true,
-      "updatedAt": "2026-12-16T04:06:47.132Z",
+      "updatedAt": "2026-12-17T04:07:58.953Z",
       "count": 300,
       "locationKey": "g297884",
       "prices": {
-        "rate": 24,
-        "ref": 172,
-        "similar": 104,
+        "rate": 23,
+        "ref": 170,
+        "similar": 107,
         "none": 0
       },
       "seasonFactor": {
-        "value": 1.2205128205128206,
+        "value": 1.3525179856115108,
         "pairs": 23,
         "source": "Station"
       },
       "rates": {
-        "plan": 22,
-        "ref": 17,
-        "occ": 18,
+        "plan": 2,
+        "ref": 106,
+        "occ": 2,
         "failed": 0,
-        "requested": 113,
-        "planned": 113
+        "requested": 153,
+        "planned": 153
       }
     },
     "gyeongju": {
       "ok": true,
-      "updatedAt": "2026-12-16T04:06:47.138Z",
+      "updatedAt": "2026-12-17T04:07:58.958Z",
       "count": 300,
       "locationKey": "g297888",
       "prices": {
-        "rate": 14,
-        "ref": 104,
-        "similar": 182,
+        "rate": 12,
+        "ref": 109,
+        "similar": 179,
         "none": 0
       },
       "seasonFactor": {
-        "value": 1.1428571428571428,
+        "value": 1.3529411764705883,
         "pairs": 11,
         "source": "Station"
       },
       "rates": {
-        "plan": 14,
-        "ref": 12,
-        "occ": 19,
+        "plan": 0,
+        "ref": 64,
+        "occ": 4,
         "failed": 0,
-        "requested": 131,
-        "planned": 131
+        "requested": 160,
+        "planned": 160
       }
     },
     "gangnam": {
       "ok": true,
-      "updatedAt": "2026-12-16T04:06:47.142Z",
+      "updatedAt": "2026-12-17T04:07:58.963Z",
       "count": 300,
       "locationKey": "g294197",
       "prices": {
         "rate": 34,
-        "ref": 201,
-        "similar": 65,
+        "ref": 203,
+        "similar": 63,
         "none": 0
       },
       "seasonFactor": {
@@ -119,12 +119,12 @@
         "source": "Station"
       },
       "rates": {
-        "plan": 33,
-        "ref": 0,
-        "occ": 20,
+        "plan": 0,
+        "ref": 129,
+        "occ": 0,
         "failed": 0,
-        "requested": 80,
-        "planned": 80
+        "requested": 151,
+        "planned": 151
       }
     }
   },
