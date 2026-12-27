@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26T10:14:36.678Z",
+  "updatedAt": "2026-12-27T10:28:04.950Z",
   "source": "Xotelo (TripAdvisor)",
   "stations": {
     "seoul": {
       "ok": true,
-      "updatedAt": "2026-12-26T10:19:30.792Z",
+      "updatedAt": "2026-12-27T10:30:52.667Z",
       "count": 300,
       "locationKey": "g294197",
       "prices": {
@@ -19,23 +19,23 @@
         "source": "Station"
       },
       "rates": {
-        "plan": 34,
+        "plan": 1,
         "ref": 0,
-        "occ": 20,
+        "occ": 0,
         "failed": 0,
-        "requested": 81,
-        "planned": 81
+        "requested": 2,
+        "planned": 2
       }
     },
     "jeju": {
       "ok": true,
-      "updatedAt": "2026-12-26T10:19:30.798Z",
+      "updatedAt": "2026-12-27T10:30:52.678Z",
       "count": 300,
       "locationKey": "g297892",
       "prices": {
         "rate": 21,
-        "ref": 135,
-        "similar": 144,
+        "ref": 134,
+        "similar": 145,
         "none": 0
       },
       "seasonFactor": {
@@ -44,23 +44,23 @@
         "source": "Station"
       },
       "rates": {
-        "plan": 20,
-        "ref": 0,
-        "occ": 20,
+        "plan": 1,
+        "ref": 10,
+        "occ": 0,
         "failed": 0,
-        "requested": 72,
-        "planned": 72
+        "requested": 27,
+        "planned": 27
       }
     },
     "busan": {
       "ok": true,
-      "updatedAt": "2026-12-26T10:19:30.802Z",
+      "updatedAt": "2026-12-27T10:30:52.687Z",
       "count": 300,
       "locationKey": "g297884",
       "prices": {
         "rate": 23,
-        "ref": 171,
-        "similar": 106,
+        "ref": 174,
+        "similar": 103,
         "none": 0
       },
       "seasonFactor": {
@@ -69,23 +69,23 @@
         "source": "Station"
       },
       "rates": {
-        "plan": 21,
-        "ref": 0,
-        "occ": 18,
+        "plan": 2,
+        "ref": 17,
+        "occ": 2,
         "failed": 0,
-        "requested": 72,
-        "planned": 72
+        "requested": 46,
+        "planned": 46
       }
     },
     "gyeongju": {
       "ok": true,
-      "updatedAt": "2026-12-26T10:19:30.807Z",
+      "updatedAt": "2026-12-27T10:30:52.694Z",
       "count": 300,
       "locationKey": "g297888",
       "prices": {
-        "rate": 14,
-        "ref": 109,
-        "similar": 177,
+        "rate": 13,
+        "ref": 113,
+        "similar": 174,
         "none": 0
       },
       "seasonFactor": {
@@ -94,17 +94,17 @@
         "source": "Station"
       },
       "rates": {
-        "plan": 11,
-        "ref": 1,
-        "occ": 16,
+        "plan": 1,
+        "ref": 22,
+        "occ": 4,
         "failed": 0,
-        "requested": 70,
-        "planned": 70
+        "requested": 63,
+        "planned": 63
       }
     },
     "gangnam": {
       "ok": true,
-      "updatedAt": "2026-12-26T10:19:30.811Z",
+      "updatedAt": "2026-12-27T10:30:52.699Z",
       "count": 300,
       "locationKey": "g294197",
       "prices": {
@@ -119,12 +119,12 @@
         "source": "Station"
       },
       "rates": {
-        "plan": 34,
+        "plan": 1,
         "ref": 0,
-        "occ": 20,
+        "occ": 0,
         "failed": 0,
-        "requested": 79,
-        "planned": 79
+        "requested": 2,
+        "planned": 2
       }
     }
   },
