@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-21T05:22:55.531Z",
+  "updatedAt": "2026-12-28T13:29:27.671Z",
   "serpapi": {
     "active": true,
     "problem": null,
     "callsLastRun": 9,
-    "left": 244,
+    "left": 232,
     "perMonth": 250,
-    "checkedAt": "2026-12-21T05:22:55.531Z"
+    "checkedAt": "2026-12-28T13:29:27.671Z"
   },
   "lastRun": {
     "mode": "grid",
-    "at": "2026-12-21T05:22:55.531Z",
+    "at": "2026-12-28T13:29:27.671Z",
     "problems": []
   },
   "grid": {
-    "updatedAt": "2026-12-21T05:22:55.518Z",
+    "updatedAt": "2026-12-28T13:29:27.544Z",
     "problems": []
   }
 }
