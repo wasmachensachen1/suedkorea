@@ -1,130 +1,130 @@
 {
-  "updatedAt": "2026-12-31T11:13:05.787Z",
+  "updatedAt": "2027-01-01T11:20:34.247Z",
   "source": "Xotelo (TripAdvisor)",
   "stations": {
     "seoul": {
       "ok": true,
-      "updatedAt": "2026-12-31T11:21:35.911Z",
+      "updatedAt": "2027-01-01T11:34:39.225Z",
       "count": 300,
       "locationKey": "g294197",
       "prices": {
-        "rate": 37,
-        "ref": 200,
-        "similar": 63,
+        "rate": 38,
+        "ref": 205,
+        "similar": 57,
         "none": 0
       },
       "seasonFactor": {
-        "value": 1.416095890410959,
-        "pairs": 36,
+        "value": 1.5298804780876494,
+        "pairs": 37,
         "source": "Station"
       },
       "rates": {
-        "plan": 1,
-        "ref": 130,
-        "occ": 0,
+        "plan": 36,
+        "ref": 111,
+        "occ": 20,
         "failed": 0,
-        "requested": 151,
-        "planned": 151
+        "requested": 230,
+        "planned": 230
       }
     },
     "jeju": {
       "ok": true,
-      "updatedAt": "2026-12-31T11:21:35.920Z",
+      "updatedAt": "2027-01-01T11:34:39.234Z",
       "count": 300,
       "locationKey": "g297892",
       "prices": {
-        "rate": 19,
-        "ref": 144,
+        "rate": 21,
+        "ref": 142,
         "similar": 137,
         "none": 0
       },
       "seasonFactor": {
-        "value": 1.2768532526475038,
-        "pairs": 17,
+        "value": 1.380952380952381,
+        "pairs": 19,
         "source": "Station"
       },
       "rates": {
-        "plan": 0,
-        "ref": 99,
-        "occ": 0,
+        "plan": 21,
+        "ref": 64,
+        "occ": 18,
         "failed": 0,
-        "requested": 149,
-        "planned": 149
+        "requested": 224,
+        "planned": 224
       }
     },
     "busan": {
       "ok": true,
-      "updatedAt": "2026-12-31T11:21:35.927Z",
+      "updatedAt": "2027-01-01T11:34:39.243Z",
       "count": 300,
       "locationKey": "g297884",
       "prices": {
-        "rate": 29,
+        "rate": 30,
         "ref": 162,
-        "similar": 109,
+        "similar": 108,
         "none": 0
       },
       "seasonFactor": {
-        "value": 1.2911896465903436,
-        "pairs": 28,
+        "value": 1.2857142857142858,
+        "pairs": 29,
         "source": "Station"
       },
       "rates": {
-        "plan": 3,
-        "ref": 103,
-        "occ": 2,
+        "plan": 28,
+        "ref": 78,
+        "occ": 18,
         "failed": 0,
-        "requested": 156,
-        "planned": 156
+        "requested": 215,
+        "planned": 215
       }
     },
     "gyeongju": {
       "ok": true,
-      "updatedAt": "2026-12-31T11:21:35.934Z",
+      "updatedAt": "2027-01-01T11:34:39.250Z",
       "count": 300,
       "locationKey": "g297888",
       "prices": {
-        "rate": 15,
-        "ref": 105,
-        "similar": 180,
+        "rate": 16,
+        "ref": 103,
+        "similar": 181,
         "none": 0
       },
       "seasonFactor": {
-        "value": 1.2727272727272727,
-        "pairs": 13,
+        "value": 1.231729055258467,
+        "pairs": 14,
         "source": "Station"
       },
       "rates": {
-        "plan": 2,
-        "ref": 62,
-        "occ": 1,
+        "plan": 13,
+        "ref": 44,
+        "occ": 18,
         "failed": 0,
-        "requested": 158,
-        "planned": 158
+        "requested": 196,
+        "planned": 196
       }
     },
     "gangnam": {
       "ok": true,
-      "updatedAt": "2026-12-31T11:21:35.940Z",
+      "updatedAt": "2027-01-01T11:34:39.258Z",
       "count": 300,
       "locationKey": "g294197",
       "prices": {
         "rate": 36,
-        "ref": 200,
-        "similar": 64,
+        "ref": 204,
+        "similar": 60,
         "none": 0
       },
       "seasonFactor": {
-        "value": 1.779965496549655,
+        "value": 1.7126574736125297,
         "pairs": 36,
         "source": "Station"
       },
       "rates": {
-        "plan": 1,
-        "ref": 128,
-        "occ": 0,
+        "plan": 34,
+        "ref": 111,
+        "occ": 20,
         "failed": 0,
-        "requested": 152,
-        "planned": 152
+        "requested": 227,
+        "planned": 227
       }
     }
   },
